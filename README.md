@@ -22,22 +22,22 @@ automation, control systems, and real-world problem solving.
 
 ### 🔹 Smart Egg Incubator Using ESP32
 Web-based smart egg incubator with remote monitoring and control.
-➡️ Repository: https://github.com/USERNAME/smart-egg-incubator-esp32
+➡️ Repository: https://github.com/YassineAnouar/smart-egg-incubator-esp32
 
 ### 🔹 Automated School Bell Control System
 Time-based automated system to control school bell ringing.
-➡️ Repository: https://github.com/USERNAME/automated-school-bell-system
+➡️ Repository: https://github.com/YassineAnouar/automated-school-bell-system
 
 ### 🔹 DIY Spot Welding Machine
 Custom-built spot welding machine for small metal welding applications.
-➡️ Repository: https://github.com/USERNAME/diy-spot-welding-machine
+➡️ Repository: https://github.com/YassineAnouar/diy-spot-welding-machine
 
 ### 🔹 Automatic Hand Dryer Using Sensors
 Sensor-based automatic hand dryer for hygiene and energy efficiency.
-➡️ Repository: https://github.com/USERNAME/automatic-hand-dryer
+➡️ Repository: https://github.com/YassineAnouar/automatic-hand-dryer
 
 ---
 
 ## 📫 Contact
-- GitHub: https://github.com/USERNAME
-- Email: your.email@example.com
+- GitHub: https://github.com/YassineAnouar
+- Email: anouar.yassinee@gmail.com
